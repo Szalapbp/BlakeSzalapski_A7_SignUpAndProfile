@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\platforms\\maccatalyst\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\platforms\\maccatalyst\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\platforms\\ios\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\platforms\\ios\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|c:\\maui\\blakeszalapski_a7_signupandprofile\\blakeszalapski_a7_signupandprofile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DC23D2-9EE7-402C-AD8A-775A4D913287}|BlakeSzalapski_A7_SignupAndProfile\\BlakeSzalapski_A7_SignupAndProfile.csproj|solutionrelative:blakeszalapski_a7_signupandprofile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\MauiProgram.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\MauiProgram.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:26:23.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:25:49.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDelegate.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:25:45.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDelegate.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\iOS\\AppDelegate.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\iOS\\AppDelegate.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\iOS\\AppDelegate.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\iOS\\AppDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:23:59.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:23:44.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BlakeSzalapski_A7_SignupAndProfile\\App.xaml.cs",
+              "ToolTip": "C:\\MAUI\\BlakeSzalapski_A7_SignUpAndProfile\\BlakeSzalapski_A7_SignupAndProfile\\App.xaml.cs",
+              "RelativeToolTip": "BlakeSzalapski_A7_SignupAndProfile\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:22:30.977Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
